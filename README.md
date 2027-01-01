@@ -1,7 +1,7 @@
-# Teacher-Guided Soft Labeling for Synthetic Emotion Data (SLATE)
+# SLATE: Soft Labels Adjusted by a Teacher Ensemble
 
 Code, generated texts with their SLATE labels, and run-level scores for the paper
-"Teacher-Guided Soft Labeling for Reliable Synthetic Data Augmentation in Emotion Classification".
+"SLATE: Soft Labels Adjusted by a Teacher Ensemble for Synthetic Data Augmentation in Emotion Classification".
 
 SLATE labels each generated text with `q = 0.25 * e_y + 0.75 * p_T(x)`, where `e_y` is the one-hot intended label
 and `p_T` is the mean distribution of three RoBERTa-base teachers trained on the small real set for as many
