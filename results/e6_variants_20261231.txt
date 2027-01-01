@@ -1,0 +1,33 @@
+pt_unif    - SLATE: +0.0019 [-0.0020, +0.0058] above 44/90 | envent +0.003 goemo_ekman -0.013 isear +0.016 low -0.003 r25 +0.009 r50 -0.001
+rank_mean  - SLATE: -0.0024 [-0.0081, +0.0033] above 36/90 | envent -0.002 goemo_ekman -0.025 isear +0.020 low -0.009 r25 +0.010 r50 -0.009
+rank_unif  - SLATE: +0.0010 [-0.0029, +0.0049] above 42/90 | envent +0.001 goemo_ekman -0.014 isear +0.016 low -0.001 r25 +0.007 r50 -0.003
+single     - SLATE: -0.0069 [-0.0095, -0.0043] above 21/90 | envent -0.007 goemo_ekman -0.007 isear -0.007 low -0.004 r25 -0.012 r50 -0.005
+ls0.75     - SLATE: -0.0059 [-0.0108, -0.0011] above 33/90 | envent -0.005 goemo_ekman -0.025 isear +0.013 low -0.010 r25 +0.003 r50 -0.011
+rank_mean  - pt_unif: -0.0043 [-0.0075, -0.0011] above 31/90
+rank_unif  - pt_unif: -0.0009 [-0.0034, +0.0016] above 44/90
+
+# per dataset and against ls0.75
+goemo_ekman rank_unif-SLATE -0.0135 [-0.0177,-0.0094] n=30 above 3
+goemo_ekman rank_mean-SLATE -0.0251 [-0.0295,-0.0207] n=30 above 0
+goemo_ekman pt_unif-SLATE -0.0132 [-0.0168,-0.0096] n=30 above 4
+goemo_ekman single-SLATE -0.0065 [-0.0092,-0.0039] n=30 above 6
+goemo_ekman ls0.75-SLATE -0.0254 [-0.0305,-0.0204] n=30 above 2
+goemo_ekman rank_unif-ls0.75 +0.0119 [+0.0064,+0.0174] n=30
+goemo_ekman rank_mean-ls0.75 +0.0003 [-0.0048,+0.0054] n=30
+isear rank_unif-SLATE +0.0156 [+0.0084,+0.0228] n=30 above 24
+isear rank_mean-SLATE +0.0199 [+0.0093,+0.0305] n=30 above 23
+isear pt_unif-SLATE +0.0163 [+0.0088,+0.0238] n=30 above 23
+isear single-SLATE -0.0069 [-0.0134,-0.0005] n=30 above 9
+isear ls0.75-SLATE +0.0129 [+0.0046,+0.0212] n=30 above 21
+isear rank_unif-ls0.75 +0.0027 [-0.0032,+0.0086] n=30
+isear rank_mean-ls0.75 +0.0070 [+0.0013,+0.0127] n=30
+envent rank_unif-SLATE +0.0009 [-0.0033,+0.0052] n=30 above 15
+envent rank_mean-SLATE -0.0020 [-0.0075,+0.0035] n=30 above 13
+envent pt_unif-SLATE +0.0025 [-0.0012,+0.0062] n=30 above 17
+envent single-SLATE -0.0073 [-0.0111,-0.0035] n=30 above 6
+envent ls0.75-SLATE -0.0053 [-0.0104,-0.0002] n=30 above 10
+envent rank_unif-ls0.75 +0.0062 [+0.0015,+0.0110] n=30
+envent rank_mean-ls0.75 +0.0033 [-0.0016,+0.0081] n=30
+ALL rank_unif-ls0.75 +0.0069 [+0.0037,+0.0101] n=90 above 58
+ALL rank_mean-ls0.75 +0.0035 [+0.0005,+0.0065] n=90 above 56
+ALL single-ls0.75 -0.0010 [-0.0061,+0.0041] n=90 above 46

@@ -1,0 +1,18 @@
+E5 (2026-12-31 final, 31431 container, torch 2.8.0+cu128): other draws of the small real training set (d1, d2).
+18 cells = 2 draws x 3 datasets x {r25, r50, low}; per cell 3 matched-update teachers + students seeds 1-5 x {slate, ls0.75, hard, real_steps}; 414/414 runs, no errors.
+Paired by (draw, dataset, regime, seed); test macro-F1; mean [mean +- 1.96 SE], wins.
+
+means per condition: real_steps 0.5502, hard 0.5665, ls0.75 0.5821, slate 0.5880
+SLATE - real_steps: +0.0378 [+0.0322, +0.0434] wins 86/90 | d1 +0.033(43/45) d2 +0.043(43/45) envent +0.037(29/30) goemo_ekman +0.022(27/30) isear +0.054(30/30)
+SLATE - ls0.75:     +0.0059 [+0.0011, +0.0108] wins 57/90 | d1 +0.001(26/45) d2 +0.011(31/45) envent +0.005(20/30) goemo_ekman +0.025(28/30) isear -0.013(9/30)
+SLATE - hard:       +0.0215 [+0.0149, +0.0281] wins 68/90 | d1 +0.017(33/45) d2 +0.026(35/45) envent +0.023(27/30) goemo_ekman +0.050(30/30) isear -0.009(11/30)
+
+by regime:
+real_steps r25 +0.0607 30/30 | r50 +0.0349 30/30 | low +0.0177 26/30
+ls0.75     r25 -0.0027 14/30 | r50 +0.0109 21/30 | low +0.0096 22/30
+hard       r25 +0.0141 21/30 | r50 +0.0235 21/30 | low +0.0268 26/30
+by dataset (95% CI):
+real_steps isear +0.0537 [+0.0437, +0.0638] envent +0.0374 [+0.0296, +0.0452] goemo +0.0222 [+0.0144, +0.0299]
+ls0.75     isear -0.0129 [-0.0212, -0.0046] envent +0.0053 [+0.0002, +0.0104] goemo +0.0254 [+0.0204, +0.0305]
+hard       isear -0.0087 [-0.0195, +0.0020] envent +0.0232 [+0.0169, +0.0295] goemo +0.0500 [+0.0460, +0.0540]
+Code: code/e5_split.py, code/e5_label.py, code/run_e5_redraw.sh, code/e5_stats.py. Raw: ~/research_backups/p11/mirror_31431/e5
